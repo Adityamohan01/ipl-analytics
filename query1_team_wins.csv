@@ -1,0 +1,143 @@
+season,team,wins,win_pct
+2024,Kolkata Knight Riders,11,78.6
+2024,Sunrisers Hyderabad,9,56.3
+2024,Rajasthan Royals,9,60.0
+2024,Chennai Super Kings,7,50.0
+2024,Delhi Capitals,7,50.0
+2024,Lucknow Super Giants,7,50.0
+2024,Royal Challengers Bengaluru,7,46.7
+2024,Gujarat Titans,5,41.7
+2024,Punjab Kings,5,35.7
+2024,Mumbai Indians,4,28.6
+2023,Gujarat Titans,11,64.7
+2023,Chennai Super Kings,10,62.5
+2023,Mumbai Indians,9,56.3
+2023,Lucknow Super Giants,8,53.3
+2023,Royal Challengers Bangalore,7,50.0
+2023,Rajasthan Royals,7,50.0
+2023,Kolkata Knight Riders,6,42.9
+2023,Punjab Kings,6,42.9
+2023,Delhi Capitals,5,35.7
+2023,Sunrisers Hyderabad,4,28.6
+2023,,1,
+2022,Gujarat Titans,12,75.0
+2022,Rajasthan Royals,10,58.8
+2022,Royal Challengers Bangalore,9,56.3
+2022,Lucknow Super Giants,9,60.0
+2022,Delhi Capitals,7,50.0
+2022,Punjab Kings,7,50.0
+2022,Kolkata Knight Riders,6,42.9
+2022,Sunrisers Hyderabad,6,42.9
+2022,Chennai Super Kings,4,28.6
+2022,Mumbai Indians,4,28.6
+2021,Chennai Super Kings,11,68.8
+2021,Delhi Capitals,10,62.5
+2021,Kolkata Knight Riders,9,52.9
+2021,Royal Challengers Bangalore,9,60.0
+2021,Mumbai Indians,7,50.0
+2021,Punjab Kings,6,42.9
+2021,Rajasthan Royals,5,35.7
+2021,Sunrisers Hyderabad,3,21.4
+2020,Mumbai Indians,11,68.8
+2020,Delhi Capitals,9,52.9
+2020,Sunrisers Hyderabad,8,50.0
+2020,Royal Challengers Bangalore,7,46.7
+2020,Kolkata Knight Riders,7,50.0
+2020,Rajasthan Royals,6,42.9
+2020,Kings XI Punjab,6,42.9
+2020,Chennai Super Kings,6,42.9
+2019,Mumbai Indians,11,68.8
+2019,Delhi Capitals,10,62.5
+2019,Chennai Super Kings,10,58.8
+2019,Sunrisers Hyderabad,6,40.0
+2019,Kings XI Punjab,6,42.9
+2019,Kolkata Knight Riders,6,42.9
+2019,Royal Challengers Bangalore,5,35.7
+2019,Rajasthan Royals,5,35.7
+2019,,1,
+2018,Chennai Super Kings,11,68.8
+2018,Sunrisers Hyderabad,10,58.8
+2018,Kolkata Knight Riders,9,56.3
+2018,Rajasthan Royals,7,46.7
+2018,Royal Challengers Bangalore,6,42.9
+2018,Kings XI Punjab,6,42.9
+2018,Mumbai Indians,6,42.9
+2018,Delhi Daredevils,5,35.7
+2017,Mumbai Indians,12,70.6
+2017,Rising Pune Supergiant,10,62.5
+2017,Kolkata Knight Riders,9,56.3
+2017,Sunrisers Hyderabad,8,57.1
+2017,Kings XI Punjab,7,50.0
+2017,Delhi Daredevils,6,42.9
+2017,Gujarat Lions,4,28.6
+2017,Royal Challengers Bangalore,3,23.1
+2016,Sunrisers Hyderabad,11,64.7
+2016,Gujarat Lions,9,56.3
+2016,Royal Challengers Bangalore,9,56.3
+2016,Kolkata Knight Riders,8,53.3
+2016,Mumbai Indians,7,50.0
+2016,Delhi Daredevils,7,50.0
+2016,Rising Pune Supergiants,5,35.7
+2016,Kings XI Punjab,4,28.6
+2015,Mumbai Indians,10,62.5
+2015,Chennai Super Kings,10,58.8
+2015,Royal Challengers Bangalore,8,50.0
+2015,Sunrisers Hyderabad,7,50.0
+2015,Kolkata Knight Riders,7,53.8
+2015,Rajasthan Royals,7,50.0
+2015,Delhi Daredevils,5,35.7
+2015,Kings XI Punjab,3,21.4
+2015,,2,
+2014,Kings XI Punjab,12,70.6
+2014,Kolkata Knight Riders,11,68.8
+2014,Chennai Super Kings,10,62.5
+2014,Mumbai Indians,7,46.7
+2014,Rajasthan Royals,7,50.0
+2014,Sunrisers Hyderabad,6,42.9
+2014,Royal Challengers Bangalore,5,35.7
+2014,Delhi Daredevils,2,14.3
+2013,Mumbai Indians,13,68.4
+2013,Chennai Super Kings,12,66.7
+2013,Rajasthan Royals,11,61.1
+2013,Sunrisers Hyderabad,10,58.8
+2013,Royal Challengers Bangalore,9,56.3
+2013,Kings XI Punjab,8,50.0
+2013,Kolkata Knight Riders,6,37.5
+2013,Pune Warriors,4,25.0
+2013,Delhi Daredevils,3,18.8
+2012,Kolkata Knight Riders,12,70.6
+2012,Delhi Daredevils,11,61.1
+2012,Chennai Super Kings,10,55.6
+2012,Mumbai Indians,10,58.8
+2012,Royal Challengers Bangalore,8,53.3
+2012,Kings XI Punjab,8,50.0
+2012,Rajasthan Royals,7,43.8
+2012,Pune Warriors,4,25.0
+2012,Deccan Chargers,4,26.7
+2011,Chennai Super Kings,11,68.8
+2011,Royal Challengers Bangalore,10,62.5
+2011,Mumbai Indians,10,62.5
+2011,Kolkata Knight Riders,8,53.3
+2011,Kings XI Punjab,7,50.0
+2011,Rajasthan Royals,6,46.2
+2011,Deccan Chargers,6,42.9
+2011,Kochi Tuskers Kerala,6,42.9
+2011,Pune Warriors,4,28.6
+2011,Delhi Daredevils,4,28.6
+2011,,1,
+2009,Royal Challengers Bangalore,17,53.1
+2009,Deccan Chargers,17,53.1
+2009,Chennai Super Kings,17,56.7
+2009,Delhi Daredevils,17,58.6
+2009,Mumbai Indians,16,55.2
+2009,Rajasthan Royals,12,44.4
+2009,Kings XI Punjab,11,39.3
+2009,Kolkata Knight Riders,10,37.0
+2007,Rajasthan Royals,13,81.3
+2007,Kings XI Punjab,10,66.7
+2007,Chennai Super Kings,9,56.3
+2007,Delhi Daredevils,7,50.0
+2007,Mumbai Indians,7,50.0
+2007,Kolkata Knight Riders,6,46.2
+2007,Royal Challengers Bangalore,4,28.6
+2007,Deccan Chargers,2,14.3
